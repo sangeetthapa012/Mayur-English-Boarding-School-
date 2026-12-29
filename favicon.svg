@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Mayur English Boarding School Crest">
+  <!-- Organic rounded botanical medallion -->
+  <circle cx="32" cy="32" r="29" fill="#174C3C" />
+  <circle cx="32" cy="32" r="25" fill="none" stroke="#DCE9DF" stroke-width="1.2" opacity="0.65" />
+  <!-- Stylized leaf / peacock plume -->
+  <path d="M32 13 C42 20 43 32 32 42 C21 32 22 20 32 13 Z" fill="#168C83" />
+  <path d="M32 16 C37 22 37.5 29 32 36 C26.5 29 27 22 32 16 Z" fill="#DCE9DF" opacity="0.92" />
+  <!-- Peacock eye / coral botanical bud -->
+  <ellipse cx="32" cy="25.5" rx="4" ry="5" fill="#174C3C" />
+  <circle cx="32" cy="25.5" r="2.2" fill="#E98265" />
+  <!-- Stylized open book stem -->
+  <path d="M18 44 Q25 40 32 44.5 Q39 40 46 44" fill="none" stroke="#F7F3E8" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M32 41 V49" stroke="#E98265" stroke-width="1.8" stroke-linecap="round" />
+</svg>

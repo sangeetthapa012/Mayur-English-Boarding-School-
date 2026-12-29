@@ -1,0 +1,7 @@
+# robots.txt for Mayur English Boarding School
+# Replace the Sitemap URL below with your verified official domain after deployment.
+
+User-agent: *
+Allow: /
+
+# Sitemap: https://YOUR-OFFICIAL-DOMAIN.example/sitemap.xml

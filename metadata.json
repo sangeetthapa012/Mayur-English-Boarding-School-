@@ -1,0 +1,6 @@
+{
+  "name": "Mayur English Boarding School",
+  "description": "Official-ready educational website template for Mayur English Boarding School in Dhangadhi, Kailali, Sudurpashchim Province, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
